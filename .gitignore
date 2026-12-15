@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+generated/
+*.pth
+*.pt
+*.bag
+third_party/
+report/*.docx
+report/*.pdf

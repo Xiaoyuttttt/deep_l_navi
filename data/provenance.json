@@ -1,0 +1,20 @@
+{
+  "experiment_date": "2026-12-10",
+  "packaged_on": "2026-12-14",
+  "sources": {
+    "NaiviBridger": {
+      "commit": "87d13f8ad20bac413a5672ea660a6d6412aecb90",
+      "url": "https://github.com/hren20/NaiviBridger.git"
+    },
+    "diffusion_policy": {
+      "commit": "5ba07ac6661db573af695b419a7947ecb704690f",
+      "url": "https://github.com/real-stanford/diffusion_policy.git"
+    },
+    "third_party/citysim": {
+      "commit": "3928b08e2598f5ead2e9b24640fe1bde262a136d",
+      "url": "https://github.com/osrf/citysim.git"
+    }
+  },
+  "weight_sha256": "8d84f35d816c029616e691e64199a0608be8be964c2ab869bfd5573875af6e4d",
+  "note": "Only path strings were reduced to basenames in published logs; numeric results are unchanged. Full online RGB/bags and weights are not redistributed."
+}

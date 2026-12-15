@@ -1,0 +1,17 @@
+{
+  "78": {
+    "max_distance_difference": 0.0,
+    "max_action_difference_m": 0.0,
+    "seeds": 8
+  },
+  "80": {
+    "max_distance_difference": 0.0,
+    "max_action_difference_m": 0.0,
+    "seeds": 8
+  },
+  "85": {
+    "max_distance_difference": 0.0,
+    "max_action_difference_m": 0.0,
+    "seeds": 8
+  }
+}

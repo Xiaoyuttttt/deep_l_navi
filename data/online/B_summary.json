@@ -1,0 +1,29 @@
+{
+  "mode": "online RGB-only navigation; Gazebo GT for recording/evaluation only",
+  "scene": "CitySim no dynamic agents, static parked vehicles retained",
+  "topomap": "topomap.json",
+  "node_count": 173,
+  "selector": {
+    "radius": 4,
+    "close_threshold": 3.0,
+    "rule": "NoMaD argmin plus one when below threshold",
+    "planner_mode": "soft_monotonic"
+  },
+  "local_model": "released NaviBridger Gaussian prior",
+  "action_scale_m": 0.22499999999999998,
+  "controller": "NoMaD PD two-coordinate branch",
+  "control_seconds": 0.75,
+  "seed": 0,
+  "status": "max_steps",
+  "steps": 450,
+  "sim_elapsed": 1286.5000000000002,
+  "final_ground_truth_xy": [
+    48.0959,
+    -36.4172
+  ],
+  "goal_ground_truth_xy": [
+    35.5918,
+    -44.9653
+  ],
+  "final_goal_error_m": 15.146700314589973
+}

@@ -1,0 +1,14 @@
+{"step":9,"sim_time":849.614,"planner_mode":"soft_monotonic_recovery","event":"subgoal_updated","navigation_state":"TRACKING","closest_node":3,"min_distance":1.6372023820877075,"current_subgoal":4}
+{"step":13,"sim_time":860.414,"planner_mode":"soft_monotonic_recovery","event":"subgoal_updated","navigation_state":"TRACKING","closest_node":6,"min_distance":3.5025296211242676,"current_subgoal":6}
+{"step":30,"sim_time":905.314,"planner_mode":"soft_monotonic_recovery","event":"subgoal_updated","navigation_state":"TRACKING","closest_node":8,"min_distance":2.418609142303467,"current_subgoal":11}
+{"step":32,"sim_time":911.964,"planner_mode":"soft_monotonic_recovery","event":"relocalization_triggered","navigation_state":"RELOCALIZATION","closest_node":2,"min_distance":12.337794303894043,"current_subgoal":11}
+{"step":33,"sim_time":913.264,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":12.2406005859375,"current_subgoal":11}
+{"step":34,"sim_time":918.514,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":12.271734237670898,"current_subgoal":11}
+{"step":35,"sim_time":921.864,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":11.961216926574707,"current_subgoal":11}
+{"step":36,"sim_time":927.064,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":11.907073974609375,"current_subgoal":11}
+{"step":37,"sim_time":930.614,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":11.982953071594238,"current_subgoal":11}
+{"step":38,"sim_time":933.764,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":11.879721641540527,"current_subgoal":11}
+{"step":39,"sim_time":937.164,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":11.795079231262207,"current_subgoal":11}
+{"step":40,"sim_time":942.364,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":4,"min_distance":12.094239234924316,"current_subgoal":11}
+{"step":41,"sim_time":945.864,"planner_mode":"soft_monotonic_recovery","event":"relocalization_search","navigation_state":"RELOCALIZATION","closest_node":3,"min_distance":12.381558418273926,"current_subgoal":11}
+{"step":42,"sim_time":949.014,"planner_mode":"soft_monotonic_recovery","event":"relocalization_failed_lost","navigation_state":"LOST","closest_node":3,"min_distance":12.024943351745605,"current_subgoal":11}
